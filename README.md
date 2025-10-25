@@ -1,11 +1,11 @@
-# aviutl-scripts
+# mapmaker
 
 自作のAviUtlスクリプト置き場
 
 ## ダウンロード
-スクリプトは[ここ](https://github.com/karoterra/aviutl-scripts)の「Code」→「Download ZIP」からどうぞ。
+スクリプトは[ここ](https://github.com/karoterra/mapmaker)の「Code」→「Download ZIP」からどうぞ。
 DLL が必要なものについては
-[Releases](https://github.com/karoterra/aviutl-scripts/releases)
+[Releases](https://github.com/karoterra/mapmaker/releases)
 からダウンロード。
 
 
