@@ -1,4 +1,4 @@
-# mapmaker
+# Capacity
 
 自作のAviUtlスクリプト置き場
 
