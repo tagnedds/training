@@ -1,4 +1,4 @@
-# Capacity
+# EasyOpenVRUtil
 
 自作のAviUtlスクリプト置き場
 
