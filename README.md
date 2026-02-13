@@ -1,4 +1,4 @@
-# EasyOpenVRUtil
+# mydemo
 
 自作のAviUtlスクリプト置き場
 
