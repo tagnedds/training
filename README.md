@@ -1,4 +1,4 @@
-# guacamole
+# training
 
 自作のAviUtlスクリプト置き場
 
